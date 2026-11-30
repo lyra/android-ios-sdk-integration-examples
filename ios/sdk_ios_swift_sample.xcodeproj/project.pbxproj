@@ -7,33 +7,18 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		88A8E124C54911AA728E351B /* Pods_sdk_ios_swift_sample.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 23F726D49CFACBBDFFFF47C0 /* Pods_sdk_ios_swift_sample.framework */; };
 		A64E2F4C2333B46D00E2578A /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A64E2F4B2333B46D00E2578A /* AppDelegate.swift */; };
 		A64E2F4E2333B46D00E2578A /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A64E2F4D2333B46D00E2578A /* ViewController.swift */; };
 		A64E2F512333B46D00E2578A /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A64E2F4F2333B46D00E2578A /* Main.storyboard */; };
 		A64E2F532333B47100E2578A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A64E2F522333B47100E2578A /* Assets.xcassets */; };
 		A64E2F562333B47100E2578A /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A64E2F542333B47100E2578A /* LaunchScreen.storyboard */; };
 		A64E2F6D2333C2E600E2578A /* ServerCommunication.swift in Sources */ = {isa = PBXBuildFile; fileRef = A64E2F6C2333C2E600E2578A /* ServerCommunication.swift */; };
-		A6BC68E523ED768D00CCBCA4 /* (null) in Embed Frameworks */ = {isa = PBXBuildFile; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		BA457B4330BDB3D800B420D7 /* LyraPaymentSDK in Frameworks */ = {isa = PBXBuildFile; productRef = BA457B4230BDB3D800B420D7 /* LyraPaymentSDK */; };
 		CB60B5762EFAEAC900C56B72 /* AppError.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB60B5752EFAEAC900C56B72 /* AppError.swift */; };
+		CB60B5782EFAEAD000C56B72 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB60B5772EFAEAD000C56B72 /* SceneDelegate.swift */; };
 /* End PBXBuildFile section */
 
-/* Begin PBXCopyFilesBuildPhase section */
-		A6BC68E623ED768D00CCBCA4 /* Embed Frameworks */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 10;
-			files = (
-				A6BC68E523ED768D00CCBCA4 /* (null) in Embed Frameworks */,
-			);
-			name = "Embed Frameworks";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-/* End PBXCopyFilesBuildPhase section */
-
 /* Begin PBXFileReference section */
-		23F726D49CFACBBDFFFF47C0 /* Pods_sdk_ios_swift_sample.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_sdk_ios_swift_sample.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		A64E2F482333B46D00E2578A /* sdk_ios_swift_sample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = sdk_ios_swift_sample.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A64E2F4B2333B46D00E2578A /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		A64E2F4D2333B46D00E2578A /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
@@ -42,9 +27,8 @@
 		A64E2F552333B47100E2578A /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		A64E2F572333B47100E2578A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		A64E2F6C2333C2E600E2578A /* ServerCommunication.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerCommunication.swift; sourceTree = "<group>"; };
-		C50B128B28D37478BE487C8A /* Pods-sdk_ios_swift_sample.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-sdk_ios_swift_sample.release.xcconfig"; path = "Target Support Files/Pods-sdk_ios_swift_sample/Pods-sdk_ios_swift_sample.release.xcconfig"; sourceTree = "<group>"; };
 		CB60B5752EFAEAC900C56B72 /* AppError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppError.swift; sourceTree = "<group>"; };
-		E9349C2326D83D16269EA5FE /* Pods-sdk_ios_swift_sample.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-sdk_ios_swift_sample.debug.xcconfig"; path = "Target Support Files/Pods-sdk_ios_swift_sample/Pods-sdk_ios_swift_sample.debug.xcconfig"; sourceTree = "<group>"; };
+		CB60B5772EFAEAD000C56B72 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -52,7 +36,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				88A8E124C54911AA728E351B /* Pods_sdk_ios_swift_sample.framework in Frameworks */,
+				BA457B4330BDB3D800B420D7 /* LyraPaymentSDK in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -62,7 +46,6 @@
 		2E1B40DE2EDC251EA693348E /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				23F726D49CFACBBDFFFF47C0 /* Pods_sdk_ios_swift_sample.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -72,7 +55,6 @@
 			children = (
 				A64E2F4A2333B46D00E2578A /* sdk_ios_swift_sample */,
 				A64E2F492333B46D00E2578A /* Products */,
-				F768911CB634DA3DAB4C61F1 /* Pods */,
 				2E1B40DE2EDC251EA693348E /* Frameworks */,
 			);
 			sourceTree = "<group>";
@@ -90,6 +72,7 @@
 			children = (
 				CB60B5752EFAEAC900C56B72 /* AppError.swift */,
 				A64E2F4B2333B46D00E2578A /* AppDelegate.swift */,
+				CB60B5772EFAEAD000C56B72 /* SceneDelegate.swift */,
 				A64E2F4D2333B46D00E2578A /* ViewController.swift */,
 				A64E2F4F2333B46D00E2578A /* Main.storyboard */,
 				A64E2F522333B47100E2578A /* Assets.xcassets */,
@@ -100,15 +83,6 @@
 			path = sdk_ios_swift_sample;
 			sourceTree = "<group>";
 		};
-		F768911CB634DA3DAB4C61F1 /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				E9349C2326D83D16269EA5FE /* Pods-sdk_ios_swift_sample.debug.xcconfig */,
-				C50B128B28D37478BE487C8A /* Pods-sdk_ios_swift_sample.release.xcconfig */,
-			);
-			path = Pods;
-			sourceTree = "<group>";
-		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -116,18 +90,18 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = A64E2F5A2333B47100E2578A /* Build configuration list for PBXNativeTarget "sdk_ios_swift_sample" */;
 			buildPhases = (
-				4FCD7093049638450803557D /* [CP] Check Pods Manifest.lock */,
 				A64E2F442333B46D00E2578A /* Sources */,
 				A64E2F452333B46D00E2578A /* Frameworks */,
 				A64E2F462333B46D00E2578A /* Resources */,
-				A6BC68E623ED768D00CCBCA4 /* Embed Frameworks */,
-				0F15EFF72AAB5D940F9C2337 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			name = sdk_ios_swift_sample;
+			packageProductDependencies = (
+				BA457B4230BDB3D800B420D7 /* LyraPaymentSDK */,
+			);
 			productName = sdk_ios_swift_sample;
 			productReference = A64E2F482333B46D00E2578A /* sdk_ios_swift_sample.app */;
 			productType = "com.apple.product-type.application";
@@ -156,6 +130,9 @@
 				Base,
 			);
 			mainGroup = A64E2F3F2333B46D00E2578A;
+			packageReferences = (
+				BA457B4130BDB3D800B420D7 /* XCRemoteSwiftPackageReference "ios-sdk" */,
+			);
 			productRefGroup = A64E2F492333B46D00E2578A /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -178,52 +155,6 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
-/* Begin PBXShellScriptBuildPhase section */
-		0F15EFF72AAB5D940F9C2337 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-sdk_ios_swift_sample/Pods-sdk_ios_swift_sample-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			inputPaths = (
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-sdk_ios_swift_sample/Pods-sdk_ios_swift_sample-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-sdk_ios_swift_sample/Pods-sdk_ios_swift_sample-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		4FCD7093049638450803557D /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-sdk_ios_swift_sample-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-/* End PBXShellScriptBuildPhase section */
-
 /* Begin PBXSourcesBuildPhase section */
 		A64E2F442333B46D00E2578A /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
@@ -233,6 +164,7 @@
 				A64E2F4E2333B46D00E2578A /* ViewController.swift in Sources */,
 				A64E2F6D2333C2E600E2578A /* ServerCommunication.swift in Sources */,
 				A64E2F4C2333B46D00E2578A /* AppDelegate.swift in Sources */,
+				CB60B5782EFAEAD000C56B72 /* SceneDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -376,15 +308,11 @@
 		};
 		A64E2F5B2333B47100E2578A /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = E9349C2326D83D16269EA5FE /* Pods-sdk_ios_swift_sample.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = YNB6GZCAPQ;
-				FRAMEWORK_SEARCH_PATHS = (
-					"$(inherited)",
-					"$(PROJECT_DIR)/Carthage/Build/iOS",
-				);
+				FRAMEWORK_SEARCH_PATHS = "$(inherited)";
 				INFOPLIST_FILE = sdk_ios_swift_sample/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -401,15 +329,11 @@
 		};
 		A64E2F5C2333B47100E2578A /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = C50B128B28D37478BE487C8A /* Pods-sdk_ios_swift_sample.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = YNB6GZCAPQ;
-				FRAMEWORK_SEARCH_PATHS = (
-					"$(inherited)",
-					"$(PROJECT_DIR)/Carthage/Build/iOS",
-				);
+				FRAMEWORK_SEARCH_PATHS = "$(inherited)";
 				INFOPLIST_FILE = sdk_ios_swift_sample/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -446,6 +370,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		BA457B4130BDB3D800B420D7 /* XCRemoteSwiftPackageReference "ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "git@github.com:lyra/ios-sdk.git";
+			requirement = {
+				kind = exactVersion;
+				version = 4.2.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		BA457B4230BDB3D800B420D7 /* LyraPaymentSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BA457B4130BDB3D800B420D7 /* XCRemoteSwiftPackageReference "ios-sdk" */;
+			productName = LyraPaymentSDK;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = A64E2F402333B46D00E2578A /* Project object */;
 }
